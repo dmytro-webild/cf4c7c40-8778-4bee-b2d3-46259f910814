@@ -120,13 +120,13 @@ export default function HomePage() {
             },
             {
               title: "Mietgeräte & Maschinen",
-              imageSrc: "https://img.b2bpic.net/free-photo/carpenter-works-with-tree_1157-18910.jpg",
+              imageSrc: "https://img.b2bpic.net/free-photo/carpenter-works-with-tree_1157-18910.jpg?_wi=1",
               imageAlt: "The carpenter works with a tree",
               href: "#contact"
             },
             {
               title: "Werkzeuge & Ausrüstung",
-              imageSrc: "https://img.b2bpic.net/free-photo/medium-shot-man-shaking-hands-indoors_23-2148920607.jpg",
+              imageSrc: "https://img.b2bpic.net/free-photo/medium-shot-man-shaking-hands-indoors_23-2148920607.jpg?_wi=1",
               imageAlt: "Medium shot man shaking hands indoors",
               href: "#contact"
             },
@@ -171,11 +171,11 @@ export default function HomePage() {
               imageAlt: "Closeup shot of the yellow and grey fragments of a modern bridge"
             },
             {
-              imageSrc: "https://img.b2bpic.net/free-photo/carpenter-works-with-tree_1157-18910.jpg",
+              imageSrc: "https://img.b2bpic.net/free-photo/carpenter-works-with-tree_1157-18910.jpg?_wi=2",
               imageAlt: "The carpenter works with a tree"
             },
             {
-              imageSrc: "https://img.b2bpic.net/free-photo/medium-shot-man-shaking-hands-indoors_23-2148920607.jpg",
+              imageSrc: "https://img.b2bpic.net/free-photo/medium-shot-man-shaking-hands-indoors_23-2148920607.jpg?_wi=2",
               imageAlt: "Medium shot man shaking hands indoors"
             }
           ]}

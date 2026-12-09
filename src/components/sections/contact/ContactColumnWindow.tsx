@@ -28,12 +28,6 @@ const defaults: Photo[] = [
   { imageSrc: "https://img.b2bpic.net/free-photo/building-construction-worker-site-with-architect_23-2149124293.jpg", imageAlt: "Building and construction worker on the site with architect" },
 ];
 
-const fieldDefs = [
-  { name: "name", type: "text", wide: false },
-  { name: "company", type: "text", wide: false },
-  { name: "email", type: "email", wide: true },
-];
-
 const ContactColumnWindow = ({
   title = "Start a project",
   submitText = "Send message",
@@ -80,33 +74,69 @@ const ContactColumnWindow = ({
             className="mt-[clamp(1.5rem,3vw,3rem)] grid grid-cols-1 gap-x-[var(--gap)] gap-y-8 sm:grid-cols-2"
           >
             {form.honeypot}
-            {fieldDefs.map((field) => (
-              <label key={field.name} className={cn("flex min-w-0 flex-col gap-2", field.wide && "sm:col-span-2")}>
-                <p className="font-mono text-[length:var(--text-label)] uppercase tracking-[var(--label-tracking)] text-muted-foreground">{labels[field.name as "name" | "company" | "email"]}</p>
-                <input
-                  name={field.name}
-                  type={field.type}
-                  required={field.name !== "company"}
-                  className="w-full min-w-0 border-b border-input bg-transparent py-2.5 text-[length:var(--text-body)] text-foreground outline-none transition-colors focus:border-foreground"
-                />
-              </label>
-            ))}
+            <label className="flex min-w-0 flex-col gap-2">
+              <p className="font-mono text-[length:var(--text-label)] uppercase tracking-[var(--label-tracking)] text-muted-foreground">Name</p>
+              <input
+                name="name"
+                type="text"
+                required
+                className="w-full min-w-0 border-b border-input bg-transparent py-2.5 text-[length:var(--text-body)] text-foreground outline-none transition-colors focus:border-foreground"
+              />
+            </label>
+            <label className="flex min-w-0 flex-col gap-2">
+              <p className="font-mono text-[length:var(--text-label)] uppercase tracking-[var(--label-tracking)] text-muted-foreground">Telefonnummer</p>
+              <input
+                name="phone"
+                type="tel"
+                required
+                className="w-full min-w-0 border-b border-input bg-transparent py-2.5 text-[length:var(--text-body)] text-foreground outline-none transition-colors focus:border-foreground"
+              />
+            </label>
+            <label className="flex min-w-0 flex-col gap-2 sm:col-span-2">
+              <p className="font-mono text-[length:var(--text-label)] uppercase tracking-[var(--label-tracking)] text-muted-foreground">E-Mail (optional)</p>
+              <input
+                name="email"
+                type="email"
+                className="w-full min-w-0 border-b border-input bg-transparent py-2.5 text-[length:var(--text-body)] text-foreground outline-none transition-colors focus:border-foreground"
+              />
+            </label>
+            <label className="flex min-w-0 flex-col gap-2 sm:col-span-2">
+              <p className="font-mono text-[length:var(--text-label)] uppercase tracking-[var(--label-tracking)] text-muted-foreground">Art des Projekts</p>
+              <select
+                name="projectType"
+                required
+                defaultValue="Neubau"
+                className="w-full min-w-0 border-b border-input bg-transparent py-2.5 text-[length:var(--text-body)] text-foreground outline-none transition-colors focus:border-foreground [&>option]:bg-card [&>option]:text-card-foreground"
+              >
+                <option value="Neubau">Neubau</option>
+                <option value="Tiefbau">Tiefbau</option>
+                <option value="Renovierung">Renovierung</option>
+                <option value="Baumarkt">Baumarkt</option>
+                <option value="Sonstiges">Sonstiges</option>
+              </select>
+            </label>
             <label className="flex min-w-0 flex-col gap-2 sm:col-span-2">
               <p className="font-mono text-[length:var(--text-label)] uppercase tracking-[var(--label-tracking)] text-muted-foreground">{labels.message}</p>
               <textarea name="message" rows={3} required className="w-full resize-none border-b border-input bg-transparent py-2.5 text-[length:var(--text-body)] text-foreground outline-none transition-colors focus:border-foreground" />
             </label>
-            <div className="flex flex-wrap items-center gap-4 sm:col-span-2">
-              <button type="submit" disabled={form.sent || form.sending} aria-live="polite" className="btn-pair group inline-flex items-center gap-[2px] rounded-full">
-                <div className="btn-secondary">
-                  <p className="btn-label">{form.sending ? sendingText : form.failed ? errorText : submitText}</p>
-                </div>
-                <div className="btn-secondary size-[2.5rem] shrink-0 px-0">
-                  <svg viewBox="0 0 16 16" aria-hidden="true" className="size-[0.875rem] group-hover:rotate-45 group-focus-visible:rotate-45" fill="none" stroke="currentColor" strokeWidth="1.6" strokeLinecap="round" strokeLinejoin="round">
-                    <path d="M4.5 11.5l7-7M5.5 4.5h6v6" />
-                  </svg>
-                </div>
-              </button>
-              {form.sent && <p role="status" className="text-[length:var(--text-small)] text-muted-foreground">{successText}</p>}
+            <div className="flex flex-col gap-3 sm:col-span-2">
+              <div className="flex flex-wrap items-center gap-4">
+                <button type="submit" disabled={form.sent || form.sending} aria-live="polite" className="btn-pair group inline-flex items-center gap-[2px] rounded-full">
+                  <div className="btn-secondary">
+                    <p className="btn-label">{form.sending ? sendingText : form.failed ? errorText : submitText}</p>
+                  </div>
+                  <div className="btn-secondary size-[2.5rem] shrink-0 px-0">
+                    <svg viewBox="0 0 16 16" aria-hidden="true" className="size-[0.875rem] group-hover:rotate-45 group-focus-visible:rotate-45" fill="none" stroke="currentColor" strokeWidth="1.6" strokeLinecap="round" strokeLinejoin="round">
+                      <path d="M4.5 11.5l7-7M5.5 4.5h6v6" />
+                    </svg>
+                  </div>
+                </button>
+                {form.sent && <p role="status" className="text-[length:var(--text-small)] text-muted-foreground">{successText}</p>}
+              </div>
+              <p className="text-[length:var(--text-small)] text-muted-foreground">
+                Ihre Angaben werden nur zur Bearbeitung Ihrer Anfrage verwendet. Mehr in der{" "}
+                <a href="/datenschutz" className="underline hover:text-foreground">Datenschutzerklärung</a>.
+              </p>
             </div>
           </motion.form>
         </div>

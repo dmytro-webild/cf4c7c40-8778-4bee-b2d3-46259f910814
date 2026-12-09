@@ -26,7 +26,7 @@ export default function ContactPersonSection({
   name = "Holger Erdinger",
   role = "Geschäftsführer",
   phone = "08263 960265",
-  button = { text: "Projekt anfragen", href: "#contact" },
+  button = { text: "Projekt anfragen", href: "/kontakt" },
   placeholderText = "[TEAMFOTO FOLGT]",
   ariaLabel,
   className,
@@ -34,7 +34,7 @@ export default function ContactPersonSection({
   const reduce = useReducedMotion();
   const kit = useKitMotion();
 
-  const formattedPhoneLink = `tel:${phone.replace(/\s+/g, "")}`;
+  const formattedPhoneLink = "tel:+498263960265";
 
   return (
     <section

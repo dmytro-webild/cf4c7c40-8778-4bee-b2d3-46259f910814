@@ -11,7 +11,7 @@ export default function HomePage() {
   return (
     <>
       <LoaderHairlineColumns
-        brand="Baugeschäft Erdinger GmbH"
+        brand="Erdinger Bau"
       />
 
       <div id="hero" data-webild-section="HeroColumnGrid" data-webild-section-id="HeroColumnGrid-1" data-section="hero" data-scene>
@@ -23,7 +23,7 @@ export default function HomePage() {
             href: "#contact"
           }}
           imageSrc="https://storage.googleapis.com/webild/users/user_3N8dBFqWNaF9SoMUD0vlEFFOzBK/uploaded-1796832301172-izuk5y07.png?_wi=1"
-          imageAlt="Fertiggestellter Rohbau eines Einfamilienhauses von Baugeschäft Erdinger GmbH in Breitenbrunn"
+          imageAlt="Fertiggestellter Rohbau eines Einfamilienhauses von Erdinger Bau in Breitenbrunn"
           introDelay={1.7}
         />
       </div>
@@ -116,7 +116,7 @@ export default function HomePage() {
             {
               title: "Eigener Fuhrpark & LKW",
               imageSrc: "https://storage.googleapis.com/webild/users/user_3N8dBFqWNaF9SoMUD0vlEFFOzBK/uploaded-1796832301167-ro2qjkjs.png?_wi=2",
-              imageAlt: "MAN LKW von Baugeschäft Erdinger GmbH mit Kran und Hänger",
+              imageAlt: "MAN LKW von Erdinger Bau mit Kran und Hänger",
               href: "#contact"
             },
             {
@@ -169,7 +169,7 @@ export default function HomePage() {
           images={[
             {
               imageSrc: "https://storage.googleapis.com/webild/users/user_3N8dBFqWNaF9SoMUD0vlEFFOzBK/uploaded-1796832301167-ro2qjkjs.png?_wi=3",
-              imageAlt: "MAN LKW der Baugeschäft Erdinger GmbH"
+              imageAlt: "MAN LKW von Erdinger Bau"
             },
             {
               imageSrc: "https://storage.googleapis.com/webild/users/user_3N8dBFqWNaF9SoMUD0vlEFFOzBK/uploaded-1796832301172-izuk5y07.png?_wi=4",

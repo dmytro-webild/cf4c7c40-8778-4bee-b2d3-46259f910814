@@ -61,24 +61,6 @@ export default function KontaktPage() {
           title="Projekt anfragen"
           submitText="Anfrage senden"
           successText="Danke! Wir melden uns schnellstmöglich."
-          images={[
-            {
-              imageSrc: "https://storage.googleapis.com/webild/users/user_3N8dBFqWNaF9SoMUD0vlEFFOzBK/uploaded-1796832301167-ro2qjkjs.png?_wi=3",
-              imageAlt: "MAN LKW von Baugeschäft Erdinger GmbH"
-            },
-            {
-              imageSrc: "https://storage.googleapis.com/webild/users/user_3N8dBFqWNaF9SoMUD0vlEFFOzBK/uploaded-1796832301172-izuk5y07.png?_wi=4",
-              imageAlt: "Rohbau Einfamilienhaus in Breitenbrunn"
-            },
-            {
-              imageSrc: "https://storage.googleapis.com/webild/users/user_3N8dBFqWNaF9SoMUD0vlEFFOzBK/uploaded-1796832301169-kld0a56u.png?_wi=4",
-              imageAlt: "Rohbaustelle Massivbau Baugeschäft Erdinger GmbH"
-            },
-            {
-              imageSrc: "https://storage.googleapis.com/webild/users/user_3N8dBFqWNaF9SoMUD0vlEFFOzBK/uploaded-1796832301166-9yefr7tt.png?_wi=3",
-              imageAlt: "Moderner Innenausbau und Holztreppe"
-            }
-          ]}
           sendingText="Wird gesendet..."
           errorText="Bitte erneut versuchen."
           labels={{
@@ -87,6 +69,65 @@ export default function KontaktPage() {
             email: "E-Mail (optional)",
             message: "Ihre Nachricht"
           }}
+          rightContent={
+            <div className="flex flex-col gap-6">
+              <div className="grid grid-cols-1 sm:grid-cols-2 gap-4">
+                <div className="kit-card p-5 rounded-[var(--radius-card)] border border-border/60">
+                  <span className="[font-family:var(--font-label)] text-[length:var(--text-label)] uppercase tracking-[var(--label-tracking)] text-accent font-semibold block">Adresse</span>
+                  <div className="mt-2 text-[length:var(--text-body)] [font-family:var(--font-body)]">
+                    <p className="font-medium text-foreground">Baugeschäft Erdinger GmbH</p>
+                    <p className="text-muted-foreground">Hirtenlohweg 10</p>
+                    <p className="text-muted-foreground">87739 Breitenbrunn</p>
+                  </div>
+                </div>
+
+                <div className="kit-card p-5 rounded-[var(--radius-card)] border border-border/60">
+                  <span className="[font-family:var(--font-label)] text-[length:var(--text-label)] uppercase tracking-[var(--label-tracking)] text-accent font-semibold block">Öffnungszeiten</span>
+                  <div className="mt-2 space-y-1 text-[length:var(--text-body)] [font-family:var(--font-body)]">
+                    <p><span className="font-medium text-foreground">Mo–Do:</span> 7:30–17:30 Uhr</p>
+                    <p><span className="font-medium text-foreground">Fr:</span> 7:30–12:00 Uhr</p>
+                  </div>
+                </div>
+
+                <div className="kit-card p-5 rounded-[var(--radius-card)] border border-border/60 sm:col-span-2">
+                  <span className="[font-family:var(--font-label)] text-[length:var(--text-label)] uppercase tracking-[var(--label-tracking)] text-accent font-semibold block">E-Mail & Telefon</span>
+                  <div className="mt-2 flex flex-wrap gap-y-1 gap-x-6 text-[length:var(--text-body)] [font-family:var(--font-body)]">
+                    <p>
+                      <span className="font-medium text-foreground">E-Mail:</span>{" "}
+                      <a href="mailto:mail@erdinger-bau.de" className="underline hover:text-accent">mail@erdinger-bau.de</a>
+                    </p>
+                    <p>
+                      <span className="font-medium text-foreground">Telefon:</span>{" "}
+                      <a href="tel:+498263960265" className="underline hover:text-accent">+49 8263 960265</a>
+                    </p>
+                  </div>
+                </div>
+              </div>
+
+              <div className="kit-card rounded-[var(--radius-card)] border border-border/60 overflow-hidden p-4">
+                <span className="[font-family:var(--font-label)] text-[length:var(--text-label)] uppercase tracking-[var(--label-tracking)] text-accent font-semibold block mb-3">Anfahrt & Standort</span>
+                <div className="relative h-64 w-full overflow-hidden rounded-[var(--radius-image)] border border-border/40">
+                  <iframe
+                    title="OpenStreetMap Standort Hirtenlohweg 10, 87739 Breitenbrunn"
+                    width="100%"
+                    height="100%"
+                    className="border-0"
+                    src="https://www.openstreetmap.org/export/embed.html?bbox=10.3700%2C48.1200%2C10.4200%2C48.1600&amp;layer=mapnik&amp;marker=48.1388%2C10.3955"
+                  />
+                </div>
+                <div className="mt-2 text-right">
+                  <a
+                    href="https://www.openstreetmap.org/?mlat=48.1388&amp;mlon=10.3955#map=15/48.1388/10.3955"
+                    target="_blank"
+                    rel="noopener noreferrer"
+                    className="text-[length:var(--text-small)] text-muted-foreground underline hover:text-accent"
+                  >
+                    Größere Karte anzeigen
+                  </a>
+                </div>
+              </div>
+            </div>
+          }
         />
       </div>
     </div>

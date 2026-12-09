@@ -47,7 +47,7 @@ export default function ImpressumPage() {
           className="kit-card p-[clamp(2rem,3vw,3.5rem)] rounded-[var(--radius-card)] border border-border/60 space-y-8"
         >
           <div>
-            <h2 className="text-[length:var(--text-h3)] font-medium mb-3 [font-family:var(--font-heading)] text-foreground">Angaben gemäß § 5 TMG</h2>
+            <h2 className="text-[length:var(--text-h3)] font-medium mb-3 [font-family:var(--font-heading)] text-foreground">Angaben gemäß § 5 DDG</h2>
             <p className="text-[length:var(--text-body)] text-muted-foreground [font-family:var(--font-body)] leading-relaxed">
               Baugeschäft Erdinger GmbH<br />
               Mühlgraben 3<br />

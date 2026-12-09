@@ -20,6 +20,7 @@ type ContactColumnWindowProps = {
   images?: Photo[];
   ariaLabel?: string;
   labels?: { name: string; company: string; email: string; message: string };
+  rightContent?: React.ReactNode;
   className?: string;
 };
 
@@ -37,6 +38,7 @@ const ContactColumnWindow = ({
   images = defaults,
   ariaLabel,
   labels = { name: "Name", company: "Company", email: "Email", message: "Message" },
+  rightContent,
   className,
 }: ContactColumnWindowProps) => {
   const reduce = useReducedMotion();
@@ -140,46 +142,50 @@ const ContactColumnWindow = ({
             </div>
           </motion.form>
         </div>
-        <div ref={windowRef} className="relative h-[26rem] overflow-hidden rounded-[var(--radius-image)] lg:h-auto lg:min-h-[32rem]">
-          <motion.div style={{ y: reduce ? 0 : drift }} className="absolute inset-x-0 -top-[6%] h-[112%]">
-            {previous && <Media src={previous.imageSrc} alt="" aria-hidden="true" loading="lazy" decoding="async" className="absolute inset-0 size-full object-cover" />}
-            <div key={slide.round} role="img" aria-label={current.imageAlt ?? ""} className="absolute inset-0">
-              {[0, 1, 2, 3].map((strip) => (
-                <motion.div
-                  key={strip}
-                  initial={reduce ? false : { clipPath: "inset(100% 0% 0% 0%)" }}
-                  animate={play ? { clipPath: "inset(0% 0% 0% 0%)" } : undefined}
-                  transition={{ duration: kit.slow, ease: kit.easeInOut, delay: strip * 0.07 }}
-                  style={{ left: `${strip * 25}%` }}
-                  className="absolute inset-y-0 w-[25.2%] overflow-hidden"
-                >
-                  <MotionMedia
-                    src={current.imageSrc}
-                    alt=""
-                    loading="lazy"
-                    decoding="async"
-                    initial={reduce ? false : { scale: 1.08 }}
-                    animate={play ? { scale: 1 } : undefined}
-                    transition={{ duration: kit.slow, ease: kit.ease }}
-                    style={{ left: `${-strip * 100}%` }}
-                    className="absolute top-0 h-full w-[400%] max-w-none object-cover"
-                  />
-                </motion.div>
-              ))}
-            </div>
-          </motion.div>
-          {[1, 2, 3].map((line) => (
-            <motion.div
-              key={line}
-              aria-hidden="true"
-              initial={reduce ? false : { scaleY: 0 }}
-              animate={play ? { scaleY: 1 } : undefined}
-              transition={{ duration: kit.slow, ease: kit.easeInOut, delay: 0.3 + line * 0.07 }}
-              style={{ left: `${line * 25}%` }}
-              className="absolute inset-y-0 w-px origin-top bg-white/25"
-            />
-          ))}
-        </div>
+        {rightContent ? (
+          <div>{rightContent}</div>
+        ) : (
+          <div ref={windowRef} className="relative h-[26rem] overflow-hidden rounded-[var(--radius-image)] lg:h-auto lg:min-h-[32rem]">
+            <motion.div style={{ y: reduce ? 0 : drift }} className="absolute inset-x-0 -top-[6%] h-[112%]">
+              {previous && <Media src={previous.imageSrc} alt="" aria-hidden="true" loading="lazy" decoding="async" className="absolute inset-0 size-full object-cover" />}
+              <div key={slide.round} role="img" aria-label={current.imageAlt ?? ""} className="absolute inset-0">
+                {[0, 1, 2, 3].map((strip) => (
+                  <motion.div
+                    key={strip}
+                    initial={reduce ? false : { clipPath: "inset(100% 0% 0% 0%)" }}
+                    animate={play ? { clipPath: "inset(0% 0% 0% 0%)" } : undefined}
+                    transition={{ duration: kit.slow, ease: kit.easeInOut, delay: strip * 0.07 }}
+                    style={{ left: `${strip * 25}%` }}
+                    className="absolute inset-y-0 w-[25.2%] overflow-hidden"
+                  >
+                    <MotionMedia
+                      src={current.imageSrc}
+                      alt=""
+                      loading="lazy"
+                      decoding="async"
+                      initial={reduce ? false : { scale: 1.08 }}
+                      animate={play ? { scale: 1 } : undefined}
+                      transition={{ duration: kit.slow, ease: kit.ease }}
+                      style={{ left: `${-strip * 100}%` }}
+                      className="absolute top-0 h-full w-[400%] max-w-none object-cover"
+                    />
+                  </motion.div>
+                ))}
+              </div>
+            </motion.div>
+            {[1, 2, 3].map((line) => (
+              <motion.div
+                key={line}
+                aria-hidden="true"
+                initial={reduce ? false : { scaleY: 0 }}
+                animate={play ? { scaleY: 1 } : undefined}
+                transition={{ duration: kit.slow, ease: kit.easeInOut, delay: 0.3 + line * 0.07 }}
+                style={{ left: `${line * 25}%` }}
+                className="absolute inset-y-0 w-px origin-top bg-white/25"
+              />
+            ))}
+          </div>
+        )}
       </div>
     </section>
   );

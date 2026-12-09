@@ -9,7 +9,7 @@ const wipe = [0.65, 0, 0.35, 1] as const;
 const items = [
   {
     title: "Einfamilienhäuser",
-    description: "Von der individuellen Planung bis zur handwerklichen Umsetzung: Wir bauen Ihr Einfamilienhaus in solider Massivbauweise mit höchster Energieeffizienz und Werthaltigkeit.",
+    description: "Von der individuellen Planung bis zur handwerklichen Umsetzung: Wir bauen Ihr Einfamilienhaus in solider Massivbauweise mit hoher Qualität und Werthaltigkeit.",
     imageSrc: "https://storage.googleapis.com/webild/users/user_3N8dBFqWNaF9SoMUD0vlEFFOzBK/uploaded-1796832301172-izuk5y07.png?_wi=1",
     imageAlt: "Fertiggestellter Rohbau eines Einfamilienhauses von Baugeschäft Erdinger GmbH"
   },
@@ -21,7 +21,7 @@ const items = [
   },
   {
     title: "Kellerbau",
-    description: "Ob Nutzkeller oder Wohnkeller: Wir realisieren wasserdichte Kellerkonstruktionen (Weiße Wanne) exakt abgestimmt auf Ihre Baugrundverhältnisse.",
+    description: "Ob Nutzkeller oder Wohnkeller: Wir realisieren fachgerechte Kellerkonstruktionen exakt abgestimmt auf Ihre Baugrundverhältnisse.",
     imageSrc: "https://storage.googleapis.com/webild/users/user_3N8dBFqWNaF9SoMUD0vlEFFOzBK/uploaded-1796832301169-kld0a56u.png?_wi=2",
     imageAlt: "Kellerbau und Fundamentarbeiten"
   },

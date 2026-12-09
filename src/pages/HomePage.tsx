@@ -48,11 +48,11 @@ export default function HomePage() {
           items={[
             {
               title: "Familienhaus",
-              description: "Schlüsselfertig oder als Rohbau für Ihr Zuhause.",
+              description: "Rohbau und Ausbau für Ihr Zuhause.",
               facts: [
                 "Individuelle Grundrissplanung",
                 "Massivbau mit Ziegel oder Beton",
-                "Höchste Energieeffizienz"
+                "Energiebewusste Massivbauweise"
               ],
               imageSrc: "https://storage.googleapis.com/webild/users/user_3N8dBFqWNaF9SoMUD0vlEFFOzBK/uploaded-1796832301172-izuk5y07.png?_wi=2",
               imageAlt: "Einfamilienhaus Rohbau Massivbauweise",
@@ -62,7 +62,7 @@ export default function HomePage() {
               title: "Rohbau & Keller",
               description: "Fundierte Basis durch Keller- und Bodenplattenbau.",
               facts: [
-                "Wasserdichte Weiße Wanne",
+                "Fachgerechte Kellerkonstruktionen",
                 "Präzise Bodenplatten",
                 "Solide Mauerwerksarbeiten"
               ],
@@ -87,7 +87,7 @@ export default function HomePage() {
               description: "Eigener LKW-Fuhrpark, Baustoffhandel und Mietgeräte.",
               facts: [
                 "Schnelle Baustofflieferung",
-                "Eigener LKW & Kran-Fuhrpark",
+                "Eigener LKW-Fuhrpark",
                 "Mietpark für Profis & Privat"
               ],
               imageSrc: "https://storage.googleapis.com/webild/users/user_3N8dBFqWNaF9SoMUD0vlEFFOzBK/uploaded-1796832301167-ro2qjkjs.png?_wi=1",
@@ -116,7 +116,7 @@ export default function HomePage() {
             {
               title: "Eigener Fuhrpark & LKW",
               imageSrc: "https://storage.googleapis.com/webild/users/user_3N8dBFqWNaF9SoMUD0vlEFFOzBK/uploaded-1796832301167-ro2qjkjs.png?_wi=2",
-              imageAlt: "MAN LKW von Baugeschäft Erdinger GmbH mit Kran und Hänger",
+              imageAlt: "MAN LKW von Baugeschäft Erdinger GmbH mit Hänger",
               href: "/baumarkt-mietpark"
             },
             {
@@ -128,7 +128,7 @@ export default function HomePage() {
             {
               title: "Innenausbau & Treppenbau",
               imageSrc: "https://storage.googleapis.com/webild/users/user_3N8dBFqWNaF9SoMUD0vlEFFOzBK/uploaded-1796832301166-9yefr7tt.png?_wi=2",
-              imageAlt: "Wohnbereich mit moderner Holztreppe und Kamin",
+              imageAlt: "Wohnbereich mit moderner Holztreppe",
               href: "/renovierung-umbau"
             }
           ]}

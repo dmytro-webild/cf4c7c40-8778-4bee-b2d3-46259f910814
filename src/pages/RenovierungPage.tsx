@@ -15,7 +15,7 @@ const services = [
   },
   {
     title: "Sanierung",
-    description: "Energetische und bautechnische Sanierung bestehender Gebäude. Wir beseitigen Feuchtigkeit, erneuern die Substanz und steigern den Gebäudewert.",
+    description: "Bautechnische Sanierung bestehender Gebäude. Wir erneuern die Substanz und steigern nachhaltig den Gebäudewert.",
     imageSrc: "https://storage.googleapis.com/webild/users/user_3N8dBFqWNaF9SoMUD0vlEFFOzBK/uploaded-1796832301169-kld0a56u.png?_wi=1",
     imageAlt: "Mauerwerkssanierung und Rohbau"
   },
@@ -27,7 +27,7 @@ const services = [
   },
   {
     title: "Innenausbau",
-    description: "Höchste Handwerkskunst im Innenbereich: Fachgerechter Trockenbau, Treppenbau, Kaminintegration und stilvolle Raumgestaltung.",
+    description: "Höchste Handwerkskunst im Innenbereich: Fachgerechter Ausbau, Treppenbau und stilvolle Raumgestaltung.",
     imageSrc: "https://storage.googleapis.com/webild/users/user_3N8dBFqWNaF9SoMUD0vlEFFOzBK/uploaded-1796832301166-9yefr7tt.png?_wi=2",
     imageAlt: "Moderner Innenausbau mit Holztreppe"
   }
@@ -68,7 +68,7 @@ export default function RenovierungPage() {
           />
 
           <p className="text-[length:var(--text-body-lg)] text-muted-foreground [font-family:var(--font-body)]">
-            Bringen Sie neues Leben in bestehende Gebäude. Wir begleiten Ihre Renovierung, Sanierung oder Ihren Umbau kompetent von der ersten Beratung bis zum schlüsselfertigen Finish.
+            Bringen Sie neues Leben in bestehende Gebäude. Wir begleiten Ihre Renovierung, Sanierung oder Ihren Umbau kompetent von der ersten Beratung bis zum fertigen Ergebnis.
           </p>
         </div>
 

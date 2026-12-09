@@ -78,8 +78,8 @@ const Portrait = ({ item, index, pass, columns, reduce, slow, ease }: PortraitPr
 const TeamLeadersBand = ({
   title = "Meet the people behind every project",
   button = { text: "View leadership", href: "#team" },
-  imageSrc = "https://images.pexels.com/photos/3184291/pexels-photo-3184291.jpeg?auto=compress&cs=tinysrgb&w=1600",
-  imageAlt = "",
+  imageSrc = "https://img.b2bpic.net/free-photo/full-shot-smiley-construction-workers-job_23-2149366630.jpg",
+  imageAlt = "Full shot smiley construction workers at job",
   items = defaults,
   ariaLabel,
   className,

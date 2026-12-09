@@ -21,7 +21,7 @@ export default function HomePage() {
             text: "Projekt anfragen",
             href: "#contact"
           }}
-          imageSrc="https://storage.googleapis.com/webild/users/user_3N8dBFqWNaF9SoMUD0vlEFFOzBK/uploaded-1796832301172-izuk5y07.png"
+          imageSrc="https://storage.googleapis.com/webild/users/user_3N8dBFqWNaF9SoMUD0vlEFFOzBK/uploaded-1796832301172-izuk5y07.png?_wi=1"
           imageAlt="Fertiggestellter Rohbau eines Einfamilienhauses von Baugeschäft Erdinger GmbH in Breitenbrunn"
           introDelay={1.7}
         />
@@ -35,7 +35,7 @@ export default function HomePage() {
             text: "Projekt anfragen",
             href: "#contact"
           }}
-          imageSrc="https://storage.googleapis.com/webild/users/user_3N8dBFqWNaF9SoMUD0vlEFFOzBK/uploaded-1796832301169-kld0a56u.png"
+          imageSrc="https://storage.googleapis.com/webild/users/user_3N8dBFqWNaF9SoMUD0vlEFFOzBK/uploaded-1796832301169-kld0a56u.png?_wi=1"
           imageAlt="Rohbau-Baustelle mit Ziegelmauerwerk und Massivbauarbeiten von Erdinger Bau"
         />
       </div>
@@ -53,7 +53,7 @@ export default function HomePage() {
                 "Massivbau mit Ziegel oder Beton",
                 "Höchste Energieeffizienz"
               ],
-              imageSrc: "https://storage.googleapis.com/webild/users/user_3N8dBFqWNaF9SoMUD0vlEFFOzBK/uploaded-1796832301172-izuk5y07.png",
+              imageSrc: "https://storage.googleapis.com/webild/users/user_3N8dBFqWNaF9SoMUD0vlEFFOzBK/uploaded-1796832301172-izuk5y07.png?_wi=2",
               imageAlt: "Einfamilienhaus Rohbau Massivbauweise",
               href: "#contact"
             },
@@ -65,7 +65,7 @@ export default function HomePage() {
                 "Präzise Bodenplatten",
                 "Solide Mauerwerksarbeiten"
               ],
-              imageSrc: "https://storage.googleapis.com/webild/users/user_3N8dBFqWNaF9SoMUD0vlEFFOzBK/uploaded-1796832301169-kld0a56u.png",
+              imageSrc: "https://storage.googleapis.com/webild/users/user_3N8dBFqWNaF9SoMUD0vlEFFOzBK/uploaded-1796832301169-kld0a56u.png?_wi=2",
               imageAlt: "Ziegelmauerwerk und Fundamentarbeiten",
               href: "#contact"
             },
@@ -77,7 +77,7 @@ export default function HomePage() {
                 "Treppenbau und Raumgestaltung",
                 "Wertsteigerung Ihrer Immobilie"
               ],
-              imageSrc: "https://storage.googleapis.com/webild/users/user_3N8dBFqWNaF9SoMUD0vlEFFOzBK/uploaded-1796832301166-9yefr7tt.png",
+              imageSrc: "https://storage.googleapis.com/webild/users/user_3N8dBFqWNaF9SoMUD0vlEFFOzBK/uploaded-1796832301166-9yefr7tt.png?_wi=1",
               imageAlt: "Hochwertiger Innenausbau und Treppenbau",
               href: "#contact"
             },
@@ -89,7 +89,7 @@ export default function HomePage() {
                 "Eigener LKW & Kran-Fuhrpark",
                 "Mietpark für Profis & Privat"
               ],
-              imageSrc: "https://storage.googleapis.com/webild/users/user_3N8dBFqWNaF9SoMUD0vlEFFOzBK/uploaded-1796832301167-ro2qjkjs.png",
+              imageSrc: "https://storage.googleapis.com/webild/users/user_3N8dBFqWNaF9SoMUD0vlEFFOzBK/uploaded-1796832301167-ro2qjkjs.png?_wi=1",
               imageAlt: "Erdinger Bau LKW und Baustoff-Fuhrpark",
               href: "#contact"
             }
@@ -108,25 +108,25 @@ export default function HomePage() {
           items={[
             {
               title: "Einfamilienhaus Rohbau",
-              imageSrc: "https://storage.googleapis.com/webild/users/user_3N8dBFqWNaF9SoMUD0vlEFFOzBK/uploaded-1796832301172-izuk5y07.png",
+              imageSrc: "https://storage.googleapis.com/webild/users/user_3N8dBFqWNaF9SoMUD0vlEFFOzBK/uploaded-1796832301172-izuk5y07.png?_wi=3",
               imageAlt: "Fertiggestellter Rohbau von Erdinger Bau in Breitenbrunn",
               href: "#contact"
             },
             {
               title: "Eigener Fuhrpark & LKW",
-              imageSrc: "https://storage.googleapis.com/webild/users/user_3N8dBFqWNaF9SoMUD0vlEFFOzBK/uploaded-1796832301167-ro2qjkjs.png",
+              imageSrc: "https://storage.googleapis.com/webild/users/user_3N8dBFqWNaF9SoMUD0vlEFFOzBK/uploaded-1796832301167-ro2qjkjs.png?_wi=2",
               imageAlt: "MAN LKW von Baugeschäft Erdinger GmbH mit Kran und Hänger",
               href: "#contact"
             },
             {
               title: "Massivbau & Mauerwerk",
-              imageSrc: "https://storage.googleapis.com/webild/users/user_3N8dBFqWNaF9SoMUD0vlEFFOzBK/uploaded-1796832301169-kld0a56u.png",
+              imageSrc: "https://storage.googleapis.com/webild/users/user_3N8dBFqWNaF9SoMUD0vlEFFOzBK/uploaded-1796832301169-kld0a56u.png?_wi=3",
               imageAlt: "Rohbauarbeiten und Ziegelmauerwerk auf der Baustelle",
               href: "#contact"
             },
             {
               title: "Innenausbau & Treppenbau",
-              imageSrc: "https://storage.googleapis.com/webild/users/user_3N8dBFqWNaF9SoMUD0vlEFFOzBK/uploaded-1796832301166-9yefr7tt.png",
+              imageSrc: "https://storage.googleapis.com/webild/users/user_3N8dBFqWNaF9SoMUD0vlEFFOzBK/uploaded-1796832301166-9yefr7tt.png?_wi=2",
               imageAlt: "Wohnbereich mit moderner Holztreppe und Kamin",
               href: "#contact"
             }
@@ -155,19 +155,19 @@ export default function HomePage() {
           successText="Danke! Wir melden uns schnellstmöglich."
           images={[
             {
-              imageSrc: "https://storage.googleapis.com/webild/users/user_3N8dBFqWNaF9SoMUD0vlEFFOzBK/uploaded-1796832301167-ro2qjkjs.png",
+              imageSrc: "https://storage.googleapis.com/webild/users/user_3N8dBFqWNaF9SoMUD0vlEFFOzBK/uploaded-1796832301167-ro2qjkjs.png?_wi=3",
               imageAlt: "MAN LKW der Baugeschäft Erdinger GmbH"
             },
             {
-              imageSrc: "https://storage.googleapis.com/webild/users/user_3N8dBFqWNaF9SoMUD0vlEFFOzBK/uploaded-1796832301172-izuk5y07.png",
+              imageSrc: "https://storage.googleapis.com/webild/users/user_3N8dBFqWNaF9SoMUD0vlEFFOzBK/uploaded-1796832301172-izuk5y07.png?_wi=4",
               imageAlt: "Rohbau Einfamilienhaus in Breitenbrunn"
             },
             {
-              imageSrc: "https://storage.googleapis.com/webild/users/user_3N8dBFqWNaF9SoMUD0vlEFFOzBK/uploaded-1796832301169-kld0a56u.png",
+              imageSrc: "https://storage.googleapis.com/webild/users/user_3N8dBFqWNaF9SoMUD0vlEFFOzBK/uploaded-1796832301169-kld0a56u.png?_wi=4",
               imageAlt: "Rohbaustelle Massivbau Erdinger Bau"
             },
             {
-              imageSrc: "https://storage.googleapis.com/webild/users/user_3N8dBFqWNaF9SoMUD0vlEFFOzBK/uploaded-1796832301166-9yefr7tt.png",
+              imageSrc: "https://storage.googleapis.com/webild/users/user_3N8dBFqWNaF9SoMUD0vlEFFOzBK/uploaded-1796832301166-9yefr7tt.png?_wi=3",
               imageAlt: "Moderner Innenausbau und Holztreppe"
             }
           ]}

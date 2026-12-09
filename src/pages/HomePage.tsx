@@ -21,8 +21,8 @@ export default function HomePage() {
             text: "Projekt anfragen",
             href: "#contact"
           }}
-          imageSrc="https://img.b2bpic.net/free-photo/close-up-construction-site-excavator_1112-1209.jpg"
-          imageAlt="excavator bucket dumping dirt"
+          imageSrc="https://img.b2bpic.net/free-photo/view-modern-construction-site_23-2151317235.jpg"
+          imageAlt="View of modern construction site"
           introDelay={1.7}
         />
       </div>
@@ -35,8 +35,8 @@ export default function HomePage() {
             text: "Projekt anfragen",
             href: "#contact"
           }}
-          imageSrc="https://img.b2bpic.net/free-photo/construction-site_74190-4467.jpg"
-          imageAlt="Construction site"
+          imageSrc="https://img.b2bpic.net/free-photo/building-construction-worker-site-with-architect_23-2149124291.jpg"
+          imageAlt="Building and construction worker on the site with architect"
         />
       </div>
 
@@ -53,8 +53,8 @@ export default function HomePage() {
                 "Massivbau mit Ziegel oder Beton",
                 "Höchste Energieeffizienz"
               ],
-              imageSrc: "https://img.b2bpic.net/free-photo/view-building-construction_23-2147694739.jpg",
-              imageAlt: "View of building under construction",
+              imageSrc: "https://img.b2bpic.net/free-photo/photo-wall-texture-pattern_58702-15165.jpg",
+              imageAlt: "Photo of wall texture pattern",
               href: "#contact"
             },
             {
@@ -65,8 +65,8 @@ export default function HomePage() {
                 "Präzise Bodenplatten",
                 "Solide Mauerwerksarbeiten"
               ],
-              imageSrc: "https://img.b2bpic.net/free-photo/construction-site_53876-23128.jpg",
-              imageAlt: "Construction site",
+              imageSrc: "https://img.b2bpic.net/free-photo/close-up-prison-bars_1122-625.jpg",
+              imageAlt: "Close-up of prison bars",
               href: "#contact"
             },
             {
@@ -77,8 +77,8 @@ export default function HomePage() {
                 "Zimmererarbeiten Dachstuhl",
                 "Passgenaue Ausführung"
               ],
-              imageSrc: "https://img.b2bpic.net/free-photo/large-modern-warehouse-theme-blur-background_1385-1620.jpg",
-              imageAlt: "blurred view of modern warehouse",
+              imageSrc: "https://img.b2bpic.net/free-photo/industrial-park-factory-building-warehouse_1417-1936.jpg",
+              imageAlt: "Industrial Park, factory building, warehouse",
               href: "#contact"
             },
             {
@@ -89,8 +89,8 @@ export default function HomePage() {
                 "Wirtschaftliche Bauweise",
                 "Termingerechte Übergabe"
               ],
-              imageSrc: "https://img.b2bpic.net/free-photo/brutalist-inspiration-architecture-background_23-2149162820.jpg",
-              imageAlt: "Brutalist inspiration architecture background",
+              imageSrc: "https://img.b2bpic.net/free-photo/different-people-taking-care-warehouse-logistics_23-2149128295.jpg",
+              imageAlt: "Different people taking care of warehouse logistics",
               href: "#contact"
             }
           ]}
@@ -108,8 +108,8 @@ export default function HomePage() {
           items={[
             {
               title: "Baustoffe für Profis",
-              imageSrc: "https://img.b2bpic.net/free-photo/warehouse-building-indoor-light-bulb-concept_53876-31113.jpg",
-              imageAlt: "Warehouse Building Indoor Light Bulb Concept",
+              imageSrc: "https://img.b2bpic.net/free-photo/construction-site-sunset-crane-lifting-container_23-2152021812.jpg",
+              imageAlt: "Construction site at sunset: crane lifting a container",
               href: "#contact"
             },
             {
@@ -120,14 +120,14 @@ export default function HomePage() {
             },
             {
               title: "Mietgeräte & Maschinen",
-              imageSrc: "https://img.b2bpic.net/free-photo/heavy-machinery-used-construction-industry-engineering_23-2151307779.jpg",
-              imageAlt: "Heavy machinery used in construction industry and engineering",
+              imageSrc: "https://img.b2bpic.net/free-photo/carpenter-works-with-tree_1157-18910.jpg",
+              imageAlt: "The carpenter works with a tree",
               href: "#contact"
             },
             {
               title: "Werkzeuge & Ausrüstung",
-              imageSrc: "https://img.b2bpic.net/free-photo/iron-steel-material-storage_1127-3261.jpg",
-              imageAlt: "industrial warehouse storage racks",
+              imageSrc: "https://img.b2bpic.net/free-photo/medium-shot-man-shaking-hands-indoors_23-2148920607.jpg",
+              imageAlt: "Medium shot man shaking hands indoors",
               href: "#contact"
             },
             {
@@ -171,12 +171,12 @@ export default function HomePage() {
               imageAlt: "Closeup shot of the yellow and grey fragments of a modern bridge"
             },
             {
-              imageSrc: "https://img.b2bpic.net/free-photo/heavy-machinery-used-construction-industry-engineering_23-2151307779.jpg",
-              imageAlt: "Baumaschinen und Fuhrpark"
+              imageSrc: "https://img.b2bpic.net/free-photo/carpenter-works-with-tree_1157-18910.jpg",
+              imageAlt: "The carpenter works with a tree"
             },
             {
-              imageSrc: "https://img.b2bpic.net/free-photo/iron-steel-material-storage_1127-3261.jpg",
-              imageAlt: "Baustofflager und Ausrüstung"
+              imageSrc: "https://img.b2bpic.net/free-photo/medium-shot-man-shaking-hands-indoors_23-2148920607.jpg",
+              imageAlt: "Medium shot man shaking hands indoors"
             }
           ]}
           sendingText="Wird gesendet..."

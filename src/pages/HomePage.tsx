@@ -21,8 +21,8 @@ export default function HomePage() {
             text: "Projekt anfragen",
             href: "#contact"
           }}
-          imageSrc="https://img.b2bpic.net/free-photo/view-modern-construction-site_23-2151317235.jpg"
-          imageAlt="View of modern construction site"
+          imageSrc="https://storage.googleapis.com/webild/users/user_3N8dBFqWNaF9SoMUD0vlEFFOzBK/uploaded-1796832301172-izuk5y07.png"
+          imageAlt="Fertiggestellter Rohbau eines Einfamilienhauses von Baugeschäft Erdinger GmbH in Breitenbrunn"
           introDelay={1.7}
         />
       </div>
@@ -35,8 +35,8 @@ export default function HomePage() {
             text: "Projekt anfragen",
             href: "#contact"
           }}
-          imageSrc="https://img.b2bpic.net/free-photo/building-construction-worker-site-with-architect_23-2149124291.jpg"
-          imageAlt="Building and construction worker on the site with architect"
+          imageSrc="https://storage.googleapis.com/webild/users/user_3N8dBFqWNaF9SoMUD0vlEFFOzBK/uploaded-1796832301169-kld0a56u.png"
+          imageAlt="Rohbau-Baustelle mit Ziegelmauerwerk und Massivbauarbeiten von Erdinger Bau"
         />
       </div>
 
@@ -53,8 +53,8 @@ export default function HomePage() {
                 "Massivbau mit Ziegel oder Beton",
                 "Höchste Energieeffizienz"
               ],
-              imageSrc: "https://img.b2bpic.net/free-photo/photo-wall-texture-pattern_58702-15165.jpg",
-              imageAlt: "Photo of wall texture pattern",
+              imageSrc: "https://storage.googleapis.com/webild/users/user_3N8dBFqWNaF9SoMUD0vlEFFOzBK/uploaded-1796832301172-izuk5y07.png",
+              imageAlt: "Einfamilienhaus Rohbau Massivbauweise",
               href: "#contact"
             },
             {
@@ -65,32 +65,32 @@ export default function HomePage() {
                 "Präzise Bodenplatten",
                 "Solide Mauerwerksarbeiten"
               ],
-              imageSrc: "https://img.b2bpic.net/free-photo/close-up-prison-bars_1122-625.jpg",
-              imageAlt: "Close-up of prison bars",
+              imageSrc: "https://storage.googleapis.com/webild/users/user_3N8dBFqWNaF9SoMUD0vlEFFOzBK/uploaded-1796832301169-kld0a56u.png",
+              imageAlt: "Ziegelmauerwerk und Fundamentarbeiten",
               href: "#contact"
             },
             {
-              title: "Stahlbetonbau",
-              description: "Tragfähige Betonelemente und passgenauer Zimmermannsbau.",
+              title: "Renovierung & Umbau",
+              description: "Fachgerechte Modernisierung und hochwertiger Innenausbau.",
               facts: [
-                "Belastbare Stahlbetondecken",
-                "Zimmererarbeiten Dachstuhl",
-                "Passgenaue Ausführung"
+                "Hochwertiger Innenausbau",
+                "Treppenbau und Raumgestaltung",
+                "Wertsteigerung Ihrer Immobilie"
               ],
-              imageSrc: "https://img.b2bpic.net/free-photo/industrial-park-factory-building-warehouse_1417-1936.jpg",
-              imageAlt: "Industrial Park, factory building, warehouse",
+              imageSrc: "https://storage.googleapis.com/webild/users/user_3N8dBFqWNaF9SoMUD0vlEFFOzBK/uploaded-1796832301166-9yefr7tt.png",
+              imageAlt: "Hochwertiger Innenausbau und Treppenbau",
               href: "#contact"
             },
             {
-              title: "Gewerbebau",
-              description: "Funktionale Massivbauten für Handwerk und Gewerbe.",
+              title: "Baumarkt & Fuhrpark",
+              description: "Eigener LKW-Fuhrpark, Baustoffhandel und Mietgeräte.",
               facts: [
-                "Robuste Hallen und Lager",
-                "Wirtschaftliche Bauweise",
-                "Termingerechte Übergabe"
+                "Schnelle Baustofflieferung",
+                "Eigener LKW & Kran-Fuhrpark",
+                "Mietpark für Profis & Privat"
               ],
-              imageSrc: "https://img.b2bpic.net/free-photo/different-people-taking-care-warehouse-logistics_23-2149128295.jpg",
-              imageAlt: "Different people taking care of warehouse logistics",
+              imageSrc: "https://storage.googleapis.com/webild/users/user_3N8dBFqWNaF9SoMUD0vlEFFOzBK/uploaded-1796832301167-ro2qjkjs.png",
+              imageAlt: "Erdinger Bau LKW und Baustoff-Fuhrpark",
               href: "#contact"
             }
           ]}
@@ -99,7 +99,7 @@ export default function HomePage() {
 
       <div id="gallery" data-webild-section="GalleryProjectTrack" data-webild-section-id="GalleryProjectTrack-1" data-section="gallery" data-scene>
         <GalleryProjectTrack
-          title="Baumarkt & Mietpark"
+          title="Unsere Eindrücke & Fuhrpark"
           hoverLabel="Mehr erfahren"
           button={{
             text: "Anfrage senden",
@@ -107,39 +107,27 @@ export default function HomePage() {
           }}
           items={[
             {
-              title: "Baustoffe für Profis",
-              imageSrc: "https://img.b2bpic.net/free-photo/construction-site-sunset-crane-lifting-container_23-2152021812.jpg",
-              imageAlt: "Construction site at sunset: crane lifting a container",
+              title: "Einfamilienhaus Rohbau",
+              imageSrc: "https://storage.googleapis.com/webild/users/user_3N8dBFqWNaF9SoMUD0vlEFFOzBK/uploaded-1796832301172-izuk5y07.png",
+              imageAlt: "Fertiggestellter Rohbau von Erdinger Bau in Breitenbrunn",
               href: "#contact"
             },
             {
-              title: "Baustoffe für Privat",
-              imageSrc: "https://img.b2bpic.net/free-photo/minimalist-hallways-background_23-2149745332.jpg",
-              imageAlt: "Minimalist hallways background",
+              title: "Eigener Fuhrpark & LKW",
+              imageSrc: "https://storage.googleapis.com/webild/users/user_3N8dBFqWNaF9SoMUD0vlEFFOzBK/uploaded-1796832301167-ro2qjkjs.png",
+              imageAlt: "MAN LKW von Baugeschäft Erdinger GmbH mit Kran und Hänger",
               href: "#contact"
             },
             {
-              title: "Mietgeräte & Maschinen",
-              imageSrc: "https://img.b2bpic.net/free-photo/carpenter-works-with-tree_1157-18910.jpg?_wi=1",
-              imageAlt: "The carpenter works with a tree",
+              title: "Massivbau & Mauerwerk",
+              imageSrc: "https://storage.googleapis.com/webild/users/user_3N8dBFqWNaF9SoMUD0vlEFFOzBK/uploaded-1796832301169-kld0a56u.png",
+              imageAlt: "Rohbauarbeiten und Ziegelmauerwerk auf der Baustelle",
               href: "#contact"
             },
             {
-              title: "Werkzeuge & Ausrüstung",
-              imageSrc: "https://img.b2bpic.net/free-photo/medium-shot-man-shaking-hands-indoors_23-2148920607.jpg?_wi=1",
-              imageAlt: "Medium shot man shaking hands indoors",
-              href: "#contact"
-            },
-            {
-              title: "Holz & Dämmstoffe",
-              imageSrc: "https://img.b2bpic.net/free-photo/stack-wooden-boards-pallet-ready-shipment-store-finished-goods-warehouse-woodworking-plant_166373-9096.jpg",
-              imageAlt: "stack of wooden boards on a pallet ready for shipment to a store a finished goods warehouse a woodworking plant",
-              href: "#contact"
-            },
-            {
-              title: "Fachberatung vor Ort",
-              imageSrc: "https://img.b2bpic.net/free-photo/drafting-supplies-around-tablet_23-2147831917.jpg",
-              imageAlt: "Drafting supplies around tablet",
+              title: "Innenausbau & Treppenbau",
+              imageSrc: "https://storage.googleapis.com/webild/users/user_3N8dBFqWNaF9SoMUD0vlEFFOzBK/uploaded-1796832301166-9yefr7tt.png",
+              imageAlt: "Wohnbereich mit moderner Holztreppe und Kamin",
               href: "#contact"
             }
           ]}
@@ -167,16 +155,20 @@ export default function HomePage() {
           successText="Danke! Wir melden uns schnellstmöglich."
           images={[
             {
-              imageSrc: "https://img.b2bpic.net/free-photo/closeup-shot-yellow-grey-fragments-modern-bridge_181624-17554.jpg",
-              imageAlt: "Closeup shot of the yellow and grey fragments of a modern bridge"
+              imageSrc: "https://storage.googleapis.com/webild/users/user_3N8dBFqWNaF9SoMUD0vlEFFOzBK/uploaded-1796832301167-ro2qjkjs.png",
+              imageAlt: "MAN LKW der Baugeschäft Erdinger GmbH"
             },
             {
-              imageSrc: "https://img.b2bpic.net/free-photo/carpenter-works-with-tree_1157-18910.jpg?_wi=2",
-              imageAlt: "The carpenter works with a tree"
+              imageSrc: "https://storage.googleapis.com/webild/users/user_3N8dBFqWNaF9SoMUD0vlEFFOzBK/uploaded-1796832301172-izuk5y07.png",
+              imageAlt: "Rohbau Einfamilienhaus in Breitenbrunn"
             },
             {
-              imageSrc: "https://img.b2bpic.net/free-photo/medium-shot-man-shaking-hands-indoors_23-2148920607.jpg?_wi=2",
-              imageAlt: "Medium shot man shaking hands indoors"
+              imageSrc: "https://storage.googleapis.com/webild/users/user_3N8dBFqWNaF9SoMUD0vlEFFOzBK/uploaded-1796832301169-kld0a56u.png",
+              imageAlt: "Rohbaustelle Massivbau Erdinger Bau"
+            },
+            {
+              imageSrc: "https://storage.googleapis.com/webild/users/user_3N8dBFqWNaF9SoMUD0vlEFFOzBK/uploaded-1796832301166-9yefr7tt.png",
+              imageAlt: "Moderner Innenausbau und Holztreppe"
             }
           ]}
           sendingText="Wird gesendet..."

@@ -26,8 +26,8 @@ export default function Layout() {
               href: "#gallery"
             },
             {
-              name: "Karriere",
-              href: "#team"
+              name: "Ansprechpartner",
+              href: "#ansprechpartner"
             },
             {
               name: "Kontakt",
@@ -72,8 +72,8 @@ export default function Layout() {
                   href: "#gallery"
                 },
                 {
-                  text: "Karriere",
-                  href: "#team"
+                  text: "Ansprechpartner",
+                  href: "#ansprechpartner"
                 },
                 {
                   text: "Kontakt",

@@ -2,7 +2,7 @@ import HeroColumnGrid from "@/components/sections/hero/HeroColumnGrid";
 import AboutIntroStatement from "@/components/sections/about/AboutIntroStatement";
 import ServicesIndustryTiles from "@/components/sections/features/ServicesIndustryTiles";
 import GalleryProjectTrack from "@/components/sections/gallery/GalleryProjectTrack";
-import TeamLeadersBand from "@/components/sections/team/TeamLeadersBand";
+import ContactPersonSection from "@/components/sections/team/ContactPersonSection";
 import ContactColumnWindow from "@/components/sections/contact/ContactColumnWindow";
 import LoaderHairlineColumns from "@/components/loaders/LoaderHairlineColumns";
 
@@ -114,8 +114,8 @@ export default function HomePage() {
             },
             {
               title: "Baustoffe für Privat",
-              imageSrc: "https://img.b2bpic.net/free-photo/woman-standing-working-laptop-workers-warehouse_259150-56902.jpg",
-              imageAlt: "Woman standing working on laptop and workers in warehouse",
+              imageSrc: "photo://building materials retail store shelf warehouse",
+              imageAlt: "Baustoffe im Baumarkt Lager",
               href: "#contact"
             },
             {
@@ -132,73 +132,31 @@ export default function HomePage() {
             },
             {
               title: "Holz & Dämmstoffe",
-              imageSrc: "https://img.b2bpic.net/free-photo/carpentry-concept-with-man-working-with-saw_23-2147773340.jpg",
-              imageAlt: "Carpentry concept with man working with saw",
+              imageSrc: "photo://stacked timber lumber wood construction material",
+              imageAlt: "Holz und Dämmstoffe auf Lager",
               href: "#contact"
             },
             {
               title: "Fachberatung vor Ort",
-              imageSrc: "https://img.b2bpic.net/free-photo/coworkers-office-with-architecture-plans-computer_329181-12372.jpg",
-              imageAlt: "Coworkers at office with architecture plans and a computer",
+              imageSrc: "photo://architectural building blueprint plans on desk construction site",
+              imageAlt: "Baupläne und Ausführungsplanung",
               href: "#contact"
             }
           ]}
         />
       </div>
 
-      <div id="team" data-webild-section="TeamLeadersBand" data-webild-section-id="TeamLeadersBand-1" data-section="team" data-scene>
-        <TeamLeadersBand
-          title="Arbeiten bei Erdinger Bau"
+      <div id="ansprechpartner" data-webild-section="ContactPersonSection" data-webild-section-id="ContactPersonSection-1" data-section="ansprechpartner" data-scene>
+        <ContactPersonSection
+          label="Ihr Ansprechpartner"
+          name="Holger Erdinger"
+          role="Geschäftsführer"
+          phone="08263 960265"
           button={{
-            text: "Jetzt bewerben",
+            text: "Projekt anfragen",
             href: "#contact"
           }}
-          imageSrc="https://img.b2bpic.net/free-photo/civil-engineer-construction-worker-manager-holding-digital-tablet-blueprints-talking-planing-about-construction-site-cooperation-teamwork-concept_640221-298.jpg"
-          imageAlt="Civil engineer and construction worker manager holding digital tablet and blueprints talking and planing about construction site Cooperation teamwork concept"
-          items={[
-            {
-              title: "Holger Erdinger",
-              description: "Inhaber & Leitung",
-              imageSrc: "https://img.b2bpic.net/free-photo/medium-shot-happy-man-with-helmet-outdoors_23-2148269262.jpg",
-              imageAlt: "Medium shot happy man with helmet outdoors"
-            },
-            {
-              title: "Felix Wagner",
-              description: "Maurermeister",
-              imageSrc: "https://img.b2bpic.net/free-photo/carpenter-worker-creating-home-decoration-from-wood-his-workshop_23-2148640323.jpg",
-              imageAlt: "Carpenter worker creating home decoration from wood in his workshop"
-            },
-            {
-              title: "Anna Neumann",
-              description: "Bauleiterin",
-              imageSrc: "https://img.b2bpic.net/free-photo/let-s-this-job-young-housewife-decided-glue-wallpaper-her-new-house-room_146671-15991.jpg",
-              imageAlt: "Let's do this job. Young housewife decided to glue wallpaper in her new house in the room"
-            },
-            {
-              title: "Tobias Richter",
-              description: "Facharbeiter Bau",
-              imageSrc: "https://img.b2bpic.net/free-photo/worker-construction-site_23-2148784067.jpg",
-              imageAlt: "Worker on a construction site"
-            },
-            {
-              title: "Lisa Weber",
-              description: "Beratung Baumarkt",
-              imageSrc: "https://img.b2bpic.net/free-photo/employee-listening-music-warehouse_482257-75314.jpg",
-              imageAlt: "Employee listening music in warehouse"
-            },
-            {
-              title: "Lukas Schmidt",
-              description: "Maurer Hochbau",
-              imageSrc: "https://img.b2bpic.net/free-photo/laughing-young-male-builder-wearing-uniform-with-gloves-holding-bricks-around-head_141793-123130.jpg",
-              imageAlt: "Laughing young male builder wearing uniform with gloves holding bricks around head "
-            },
-            {
-              title: "Katharina Hoffmann",
-              description: "Verwaltung",
-              imageSrc: "https://img.b2bpic.net/free-photo/young-female-entrepreneur-cafe-manager-standing-with-tablet-showing-approval-recommending-restau_1258-137920.jpg",
-              imageAlt: "Young female entrepreneur cafe manager standing with tablet and showing approval recommending restau"
-            }
-          ]}
+          placeholderText="[TEAMFOTO FOLGT]"
         />
       </div>
 
@@ -209,16 +167,16 @@ export default function HomePage() {
           successText="Danke! Wir melden uns schnellstmöglich."
           images={[
             {
-              imageSrc: "https://img.b2bpic.net/free-photo/old-man-with-helmet-plans_1187-3334.jpg",
-              imageAlt: "Old man with helmet and plans"
+              imageSrc: "photo://modern concrete construction site building under construction",
+              imageAlt: "Baustelle der Baugeschäft Erdinger GmbH"
             },
             {
-              imageSrc: "https://img.b2bpic.net/free-photo/low-angle-smiley-people-looking-each-other_23-2148269330.jpg",
-              imageAlt: "Low angle smiley people looking at each other"
+              imageSrc: "https://img.b2bpic.net/free-photo/heavy-machinery-used-construction-industry-engineering_23-2151307779.jpg",
+              imageAlt: "Baumaschinen und Fuhrpark"
             },
             {
-              imageSrc: "https://img.b2bpic.net/free-photo/close-up-experienced-carpenter-his-younger-employee_329181-15602.jpg",
-              imageAlt: "Close up on experienced carpenter and his younger employee"
+              imageSrc: "https://img.b2bpic.net/free-photo/iron-steel-material-storage_1127-3261.jpg",
+              imageAlt: "Baustofflager und Ausrüstung"
             }
           ]}
           sendingText="Wird gesendet..."

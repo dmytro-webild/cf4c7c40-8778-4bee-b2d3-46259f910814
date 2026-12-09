@@ -3,12 +3,14 @@ type HydraArrowPillProps = {
   href?: string;
   tone?: "lime" | "deep";
   className?: string;
+  target?: string;
+  rel?: string;
 };
 
-const HydraArrowPill = ({ text, href = "#", tone = "lime", className = "" }: HydraArrowPillProps) => {
+const HydraArrowPill = ({ text, href = "#", tone = "lime", className = "", target, rel }: HydraArrowPillProps) => {
   const button = tone === "lime" ? "btn-primary" : "btn-secondary";
   return (
-    <a href={href} className={`btn-pair group inline-flex items-center gap-[2px] rounded-full ${className}`}>
+    <a href={href} target={target} rel={rel} className={`btn-pair group inline-flex items-center gap-[2px] rounded-full ${className}`}>
       <div className={button}>
         <p className="btn-label">{text}</p>
       </div>

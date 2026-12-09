@@ -141,8 +141,10 @@ export default function HomePage() {
           title="Das sagen unsere Bauherren"
           googleRatingText="5,0 von 5 Sternen bei Google (5 Bewertungen)"
           button={{
-            text: "Alle Bewertungen auf Google",
-            href: "[GOOGLE-PROFIL-LINK]"
+            text: "Bewerten Sie uns bei Google",
+            href: "https://search.google.com/local/writereview?placeid=ChIJq9lpEp34m0cRFbatXiaeQfw",
+            target: "_blank",
+            rel: "noopener noreferrer",
           }}
         />
       </div>

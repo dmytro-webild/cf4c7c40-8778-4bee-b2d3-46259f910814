@@ -2,6 +2,7 @@ import HeroColumnGrid from "@/components/sections/hero/HeroColumnGrid";
 import AboutIntroStatement from "@/components/sections/about/AboutIntroStatement";
 import ServicesIndustryTiles from "@/components/sections/features/ServicesIndustryTiles";
 import GalleryProjectTrack from "@/components/sections/gallery/GalleryProjectTrack";
+import TestimonialsSection from "@/components/sections/testimonials/TestimonialsSection";
 import ContactPersonSection from "@/components/sections/team/ContactPersonSection";
 import ContactColumnWindow from "@/components/sections/contact/ContactColumnWindow";
 import LoaderHairlineColumns from "@/components/loaders/LoaderHairlineColumns";
@@ -131,6 +132,18 @@ export default function HomePage() {
               href: "#contact"
             }
           ]}
+        />
+      </div>
+
+      <div id="testimonials" data-webild-section="TestimonialsSection" data-webild-section-id="TestimonialsSection-1" data-section="testimonials">
+        <TestimonialsSection
+          label="Kundenstimmen"
+          title="Das sagen unsere Bauherren"
+          googleRatingText="5,0 von 5 Sternen bei Google (5 Bewertungen)"
+          button={{
+            text: "Alle Bewertungen auf Google",
+            href: "[GOOGLE-PROFIL-LINK]"
+          }}
         />
       </div>
 

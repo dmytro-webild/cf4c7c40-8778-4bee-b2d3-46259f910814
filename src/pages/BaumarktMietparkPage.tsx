@@ -68,7 +68,7 @@ export default function BaumarktMietparkPage() {
                 [SORTIMENT]
               </div>
               <p className="text-[length:var(--text-body)] text-muted-foreground mb-6 [font-family:var(--font-body)]">
-                Alles für Rohbau, Ausbau, Garten- und Landschaftsbau direkt vor Ort in Breitenbrunn zum Mitnehmen oder liefern lassen.
+                Alles für Rohbau und Ausbau direkt vor Ort in Breitenbrunn zum Mitnehmen.
               </p>
             </div>
             <div className="pt-2">

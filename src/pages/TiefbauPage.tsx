@@ -64,7 +64,7 @@ export default function TiefbauPage() {
               </div>
               <h2 className="text-[length:var(--text-h3)] font-medium mb-3 [font-family:var(--font-heading)] text-foreground">Erdarbeiten und Fundamente</h2>
               <p className="text-[length:var(--text-body)] text-muted-foreground mb-6 [font-family:var(--font-body)]">
-                Präzise Erdaushubarbeiten, Gründungen, Schotterbetten und die Vorbereitung tragfähiger Fundamente für Wohn- und Gewerbebauten.
+                Präzise Erdaushubarbeiten, Gründungen, Schotterbetten und die Vorbereitung tragfähiger Fundamente für Wohn- und Bauprojekte.
               </p>
             </div>
             <div className="pt-2">

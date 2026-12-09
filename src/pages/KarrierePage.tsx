@@ -6,8 +6,8 @@ import { useSiteForm } from "@/components/kit/submitForm";
 const wipe = [0.65, 0, 0.35, 1] as const;
 
 const jobs = [
-  { title: "Maurer (m/w/d)", type: "Vollzeit", location: "Breitenbrunn & Baustellen Region Unterallgäu" },
-  { title: "Baufacharbeiter (m/w/d)", type: "Vollzeit", location: "Breitenbrunn & Baustellen Region Unterallgäu" },
+  { title: "Maurer (m/w/d)", type: "Festanstellung", location: "Breitenbrunn & Baustellen Region Unterallgäu" },
+  { title: "Baufacharbeiter (m/w/d)", type: "Festanstellung", location: "Breitenbrunn & Baustellen Region Unterallgäu" },
   { title: "Ausbildung Maurer (m/w/d)", type: "Ausbildung", location: "Breitenbrunn" },
 ];
 
@@ -183,6 +183,10 @@ export default function KarrierePage() {
                   Vielen Dank für Ihre Bewerbung! Wir melden uns zeitnah bei Ihnen.
                 </p>
               )}
+              <p className="text-[length:var(--text-small)] text-muted-foreground w-full mt-2">
+                Ihre Angaben werden nur zur Bearbeitung Ihrer Bewerbung verwendet. Mehr in der{" "}
+                <a href="/datenschutz" className="underline hover:text-foreground">Datenschutzerklärung</a>.
+              </p>
             </div>
           </form>
         </motion.div>

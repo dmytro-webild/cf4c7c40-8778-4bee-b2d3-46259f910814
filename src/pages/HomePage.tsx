@@ -114,8 +114,8 @@ export default function HomePage() {
             },
             {
               title: "Baustoffe für Privat",
-              imageSrc: "photo://building materials retail store shelf warehouse",
-              imageAlt: "Baustoffe im Baumarkt Lager",
+              imageSrc: "https://img.b2bpic.net/free-photo/minimalist-hallways-background_23-2149745332.jpg",
+              imageAlt: "Minimalist hallways background",
               href: "#contact"
             },
             {
@@ -132,14 +132,14 @@ export default function HomePage() {
             },
             {
               title: "Holz & Dämmstoffe",
-              imageSrc: "photo://stacked timber lumber wood construction material",
-              imageAlt: "Holz und Dämmstoffe auf Lager",
+              imageSrc: "https://img.b2bpic.net/free-photo/stack-wooden-boards-pallet-ready-shipment-store-finished-goods-warehouse-woodworking-plant_166373-9096.jpg",
+              imageAlt: "stack of wooden boards on a pallet ready for shipment to a store a finished goods warehouse a woodworking plant",
               href: "#contact"
             },
             {
               title: "Fachberatung vor Ort",
-              imageSrc: "photo://architectural building blueprint plans on desk construction site",
-              imageAlt: "Baupläne und Ausführungsplanung",
+              imageSrc: "https://img.b2bpic.net/free-photo/drafting-supplies-around-tablet_23-2147831917.jpg",
+              imageAlt: "Drafting supplies around tablet",
               href: "#contact"
             }
           ]}
@@ -167,8 +167,8 @@ export default function HomePage() {
           successText="Danke! Wir melden uns schnellstmöglich."
           images={[
             {
-              imageSrc: "photo://modern concrete construction site building under construction",
-              imageAlt: "Baustelle der Baugeschäft Erdinger GmbH"
+              imageSrc: "https://img.b2bpic.net/free-photo/closeup-shot-yellow-grey-fragments-modern-bridge_181624-17554.jpg",
+              imageAlt: "Closeup shot of the yellow and grey fragments of a modern bridge"
             },
             {
               imageSrc: "https://img.b2bpic.net/free-photo/heavy-machinery-used-construction-industry-engineering_23-2151307779.jpg",

@@ -73,7 +73,7 @@ export default function ContactPersonSection({
             <div className="flex flex-col gap-4">
               <div className="flex items-center gap-2.5 text-muted-foreground [font-family:var(--font-label)] text-[length:var(--text-label)] uppercase tracking-[var(--label-tracking)]">
                 <Building2 className="size-4 text-primary shrink-0" />
-                <span>Baugeschäft Erdinger GmbH</span>
+                <span>Erdinger Bau</span>
               </div>
 
               <div className="mt-2">

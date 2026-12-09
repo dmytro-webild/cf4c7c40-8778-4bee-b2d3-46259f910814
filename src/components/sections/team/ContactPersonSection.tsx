@@ -73,7 +73,7 @@ export default function ContactPersonSection({
             <div className="flex flex-col gap-4">
               <div className="flex items-center gap-2.5 text-muted-foreground [font-family:var(--font-label)] text-[length:var(--text-label)] uppercase tracking-[var(--label-tracking)]">
                 <Building2 className="size-4 text-primary shrink-0" />
-                <span>Erdinger Bau</span>
+                <span>Baugeschäft Erdinger GmbH</span>
               </div>
 
               <div className="mt-2">
@@ -129,7 +129,7 @@ export default function ContactPersonSection({
                 {placeholderText}
               </p>
               <p className="text-[length:var(--text-small)] text-muted-foreground [font-family:var(--font-body)]">
-                Aktuelles Gruppenfoto des Erdinger Bau Teams wird in Kürze ergänzt.
+                Aktuelles Gruppenfoto des Baugeschäft Erdinger GmbH Teams wird in Kürze ergänzt.
               </p>
             </div>
           </motion.div>

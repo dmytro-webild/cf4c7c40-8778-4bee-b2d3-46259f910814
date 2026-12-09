@@ -11,19 +11,19 @@ export default function HomePage() {
   return (
     <>
       <LoaderHairlineColumns
-        brand="Erdinger Bau"
+        brand="Baugeschäft Erdinger GmbH"
       />
 
       <div id="hero" data-webild-section="HeroColumnGrid" data-webild-section-id="HeroColumnGrid-1" data-section="hero" data-scene>
         <HeroColumnGrid
           title="Ihr Partner fürs Bauen im Unterallgäu"
-          description="Erdinger Bau – Hochbau, Tiefbau und Renovierung aus Breitenbrunn. Mit eigenem Baumarkt und Mietpark alles aus einer Hand."
+          description="Baugeschäft Erdinger GmbH – Hochbau, Tiefbau und Renovierung aus Breitenbrunn. Mit eigenem Baumarkt und Mietpark alles aus einer Hand."
           primaryButton={{
             text: "Projekt anfragen",
             href: "#contact"
           }}
           imageSrc="https://storage.googleapis.com/webild/users/user_3N8dBFqWNaF9SoMUD0vlEFFOzBK/uploaded-1796832301172-izuk5y07.png?_wi=1"
-          imageAlt="Fertiggestellter Rohbau eines Einfamilienhauses von Erdinger Bau in Breitenbrunn"
+          imageAlt="Fertiggestellter Rohbau eines Einfamilienhauses von Baugeschäft Erdinger GmbH in Breitenbrunn"
           introDelay={1.7}
         />
       </div>
@@ -37,7 +37,7 @@ export default function HomePage() {
             href: "#contact"
           }}
           imageSrc="https://storage.googleapis.com/webild/users/user_3N8dBFqWNaF9SoMUD0vlEFFOzBK/uploaded-1796832301169-kld0a56u.png?_wi=1"
-          imageAlt="Rohbau-Baustelle mit Ziegelmauerwerk und Massivbauarbeiten von Erdinger Bau"
+          imageAlt="Rohbau-Baustelle mit Ziegelmauerwerk und Massivbauarbeiten von Baugeschäft Erdinger GmbH"
         />
       </div>
 
@@ -91,7 +91,7 @@ export default function HomePage() {
                 "Mietpark für Profis & Privat"
               ],
               imageSrc: "https://storage.googleapis.com/webild/users/user_3N8dBFqWNaF9SoMUD0vlEFFOzBK/uploaded-1796832301167-ro2qjkjs.png?_wi=1",
-              imageAlt: "Erdinger Bau LKW und Baustoff-Fuhrpark",
+              imageAlt: "Baugeschäft Erdinger GmbH LKW und Baustoff-Fuhrpark",
               href: "#contact"
             }
           ]}
@@ -110,13 +110,13 @@ export default function HomePage() {
             {
               title: "Einfamilienhaus Rohbau",
               imageSrc: "https://storage.googleapis.com/webild/users/user_3N8dBFqWNaF9SoMUD0vlEFFOzBK/uploaded-1796832301172-izuk5y07.png?_wi=3",
-              imageAlt: "Fertiggestellter Rohbau von Erdinger Bau in Breitenbrunn",
+              imageAlt: "Fertiggestellter Rohbau von Baugeschäft Erdinger GmbH in Breitenbrunn",
               href: "#contact"
             },
             {
               title: "Eigener Fuhrpark & LKW",
               imageSrc: "https://storage.googleapis.com/webild/users/user_3N8dBFqWNaF9SoMUD0vlEFFOzBK/uploaded-1796832301167-ro2qjkjs.png?_wi=2",
-              imageAlt: "MAN LKW von Erdinger Bau mit Kran und Hänger",
+              imageAlt: "MAN LKW von Baugeschäft Erdinger GmbH mit Kran und Hänger",
               href: "#contact"
             },
             {
@@ -169,7 +169,7 @@ export default function HomePage() {
           images={[
             {
               imageSrc: "https://storage.googleapis.com/webild/users/user_3N8dBFqWNaF9SoMUD0vlEFFOzBK/uploaded-1796832301167-ro2qjkjs.png?_wi=3",
-              imageAlt: "MAN LKW von Erdinger Bau"
+              imageAlt: "MAN LKW von Baugeschäft Erdinger GmbH"
             },
             {
               imageSrc: "https://storage.googleapis.com/webild/users/user_3N8dBFqWNaF9SoMUD0vlEFFOzBK/uploaded-1796832301172-izuk5y07.png?_wi=4",
@@ -177,7 +177,7 @@ export default function HomePage() {
             },
             {
               imageSrc: "https://storage.googleapis.com/webild/users/user_3N8dBFqWNaF9SoMUD0vlEFFOzBK/uploaded-1796832301169-kld0a56u.png?_wi=4",
-              imageAlt: "Rohbaustelle Massivbau Erdinger Bau"
+              imageAlt: "Rohbaustelle Massivbau Baugeschäft Erdinger GmbH"
             },
             {
               imageSrc: "https://storage.googleapis.com/webild/users/user_3N8dBFqWNaF9SoMUD0vlEFFOzBK/uploaded-1796832301166-9yefr7tt.png?_wi=3",

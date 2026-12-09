@@ -7,7 +7,7 @@ export default function Layout() {
     <div className="relative isolate min-h-svh flex flex-col bg-background text-foreground" data-button="solid" data-card="default" data-pattern="none">
       <header data-webild-section="Header">
         <NavbarBoxLinks
-          brand="Erdinger Bau"
+          brand="Baugeschäft Erdinger GmbH"
           navItems={[
             {
               name: "Start",
@@ -99,10 +99,10 @@ export default function Layout() {
               ]
             }
           ]}
-          wordmark="ERDINGER BAU"
+          wordmark="BAUGESCHÄFT ERDINGER GMBH"
           city="Breitenbrunn"
           timeZone="Europe/Berlin"
-          copyright="© 2026 Erdinger Bau"
+          copyright="© 2026 Baugeschäft Erdinger GmbH"
         />
       </footer>
     </div>
